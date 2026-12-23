@@ -1,0 +1,1 @@
+demostrating git fetch in real life devOps practice
